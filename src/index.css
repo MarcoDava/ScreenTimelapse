@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: transparent;
+  color: #F4F4F5;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2A2A35; border-radius: 2px; }
+
+.timer-text {
+  font-family: 'Azeret Mono', monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+@keyframes pulse-rec {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+@keyframes glow-ring {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 45, 32, 0.4); }
+  50% { box-shadow: 0 0 0 8px rgba(255, 45, 32, 0); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes expand-width {
+  from { max-width: 52px; opacity: 0.4; }
+  to { max-width: 300px; opacity: 1; }
+}
+
+.animate-pulse-rec { animation: pulse-rec 1.4s ease-in-out infinite; }
+.animate-glow-rec { animation: glow-ring 1.4s ease-in-out infinite; }
+.animate-fade-up { animation: fade-up 0.22s ease-out; }
+.animate-expand { animation: expand-width 0.25s ease-out forwards; }
+
+.settings-scroll { overflow-y: auto; }

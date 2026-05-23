@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\marco\\\\Desktop\\\\ScreenRecordTimelapse\" -Recurse | Where-Object { -not $_.PSIsContainer } | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\(\"C:\\\\Users\\\\marco\\\\Desktop\\\\ScreenRecordTimelapse\\\\\",\"\"\\) })",
+      "PowerShell(Get-Content \"C:\\\\Users\\\\marco\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-marco-Desktop-ScreenRecordTimelapse\\\\3f339794-c408-43cb-9b55-da4f384eba4c\\\\tasks\\\\bdz8wvrdl.output\" 2>&1 | Where-Object { $_ -match \"error|warning:|Finished|Checking\" } | Select-Object -Last 20)",
+      "PowerShell(Get-Content \"C:\\\\Users\\\\marco\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-marco-Desktop-ScreenRecordTimelapse\\\\3f339794-c408-43cb-9b55-da4f384eba4c\\\\tasks\\\\bme5thyxf.output\" 2>&1 | Where-Object { $_ -match \"error|warning:|Finished|Compiling|Running|VITE|ready\" } | Select-Object -Last 30)",
+      "PowerShell(cargo build *)"
+    ]
+  }
+}
